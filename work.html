@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Experience - Jackson</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="work.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-warning fs-3" href="#">Jackson</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="port.html">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link active text-warning" href="work.html">Work</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- MAIN TITLE -->
+<div class="text-center mt-5">
+    <h1 class="fw-bold text-white">MY <span class="text-warning">WORK EXPERIENCE</span></h1>
+</div>
+
+<!-- WORK EXPERIENCE SECTION -->
+<div class="container mt-5">
+    <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-md-4">
+            <div class="card work-card text-center p-4">
+                <i class="fas fa-briefcase work-icon mb-3"></i>
+                <h3 class="fw-bold">IT Support Intern</h3>
+                <p class="company">Muhanga District</p>
+                <p class="period">2025</p>
+                <p class="description">
+                    Provided technical support, troubleshooting and assisted staff with system operations.
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-4">
+            <div class="card work-card text-center p-4">
+                <i class="fas fa-chalkboard-user work-icon mb-3"></i>
+                <h3 class="fw-bold">Computer Skills Tutor</h3>
+                <p class="company">Community Teaching</p>
+                <p class="period">2023 - 2024</p>
+                <p class="description">
+                    Taught Microsoft Office, typing, and basic IT to students and the community.
+                </p>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-4">
+            <div class="card work-card text-center p-4">
+                <i class="fas fa-laptop-code work-icon mb-3"></i>
+                <h3 class="fw-bold">Frontend Developer</h3>
+                <p class="company">Freelance</p>
+                <p class="period">2024 - Present</p>
+                <p class="description">
+                    Created modern responsive websites with HTML, CSS, and JavaScript.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FEEDBACK FORM -->
+<div class="container mt-5 mb-5">
+    <div class="card feedback-card p-4 mx-auto" style="max-width: 600px;">
+        <h2 class="text-center text-warning fw-bold mb-3">Leave Feedback</h2>
+
+        <form id="workForm">
+            <div class="mb-3">
+                <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <div class="mb-3">
+                <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+            </div>
+
+            <div class="mb-3">
+                <textarea id="message" rows="5" class="form-control" placeholder="Your Message" required></textarea>
+            </div>
+
+            <button class="btn btn-warning w-100 fw-bold" type="submit">Submit Feedback</button>
+            <p id="status" class="text-center mt-2"></p>
+        </form>
+    </div>
+</div>
+
+<!-- Bootstrap Script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="work.js"></script>
+
+</body>
+</html>

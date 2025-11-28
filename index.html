@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jackson Murazeyesu - Web Designer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">JACKSON</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="work.html" class="nav-link">Work</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                 <li class="nav-item"><a href="port.html" class="nav-link">Portifolio</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" id="home">
+        <div class="image-section">
+            <img src="222010127.jpg" alt="Profile" />
+        </div>
+        <div class="content-section">
+            <h2><span class="line"></span> I’M JACKSON MURAZEYESU.</h2>
+            <h1>WEB DESIGNER</h1>
+            <p>
+                I'm a Rwanda‑based web designer and front‑end developer focused on crafting clean & user‑friendly experiences.
+                I am passionate about building excellent software that improves the lives of those around me.
+            </p>
+            <a href="work.html" class="btn">MORE ABOUT ME →</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Mobile menu toggle
+        const toggle = document.querySelector('.nav-toggle');
+        const menu = document.querySelector('.nav-menu');
+
+        toggle.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

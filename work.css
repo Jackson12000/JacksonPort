@@ -1,0 +1,51 @@
+body {
+    background: #0e0e0e;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Work Cards */
+.work-card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    color: #ddd;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.work-card:hover {
+    transform: translateY(-6px);
+    border-color: #f7b500;
+    box-shadow: 0 8px 25px rgba(247, 181, 0, 0.2);
+}
+
+.work-icon {
+    font-size: 45px;
+    color: #f7b500;
+}
+
+.company {
+    font-weight: 600;
+    color: #bbb;
+}
+
+.period {
+    color: #888;
+    font-size: 14px;
+}
+
+.description {
+    font-size: 15px;
+}
+
+/* Feedback Form */
+.feedback-card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#status {
+    font-size: 14px;
+    color: #f7b500;
+}

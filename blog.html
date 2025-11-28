@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog - Jackson</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Jackson</div>
+      <nav class="main-nav">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="works.html">WORKS</a>
+        <a href="port.html">Portifolio</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+        <a class="active" href="blog.html">BLOG</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h2>LATEST <span>POST</span></h2>
+      </div>
+    </section>
+
+    <section class="blog-area">
+      <div class="container blog-grid">
+        <!-- Posts column -->
+        <div class="posts-col">
+          <article class="post-card">
+            <a href="#"><img src="blog3.jpeg" alt="Evergreen vs Topical" /></a>
+            <div class="card-body">
+              <h3><a href="#">Evergreen versus topical content: An overview</a></h3>
+              <div class="meta">October 14, 2023  |  0 comments</div>
+              <p class="excerpt">
+                Aliquam hendrerit sollicitudin purus, quis rutrum mi accumsan nec. Quisque bibendum orci ac nibh facilisis, at malesuada orci...
+              </p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <a href="#"><img src="blog1.jpeg" alt="Email List" /></a>
+            <div class="card-body">
+              <h3><a href="#">How to Own Your Audience by Creating an Email List</a></h3>
+              <div class="meta">October 12, 2023  |  0 comments</div>
+              <p class="excerpt">
+                Aliquam hendrerit sollicitudin purus, quis rutrum mi accumsan nec. Quisque bibendum orci ac nibh facilisis, at malesuada orci...
+              </p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <a href="#"><img src="blog2.jpeg" alt="Deep Learning Toolkit" /></a>
+            <div class="card-body">
+              <h3><a href="#">Top 10 Toolkits for Deep Learning in 2020</a></h3>
+              <div class="meta">September 20, 2023  |  2 comments</div>
+              <p class="excerpt">
+                Short overview of toolkits and libraries you can use for deep learning projects and research.
+              </p>
+            </div>
+          </article>
+
+          <!-- Add more post-cards as needed -->
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="widget search-widget">
+            <h4>Search</h4>
+            <div class="search-box">
+              <input id="search-input" type="text" placeholder="Search posts..." />
+              <button id="search-btn"><i class="fa fa-search"></i></button>
+            </div>
+          </div>
+
+          <div class="widget recent-widget">
+            <h4>Recent Posts</h4>
+            <ul class="recent-list">
+              <li><a href="#">Evergreen Versus Topical Content: An Overview</a></li>
+              <li><a href="#">How To Own Your Audience By Creating An Email List</a></li>
+              <li><a href="#">Top 10 Toolkits For Deep Learning In 2020</a></li>
+              <li><a href="#">Everything You Need To Know About Web Accessibility</a></li>
+            </ul>
+          </div>
+
+          <div class="widget keywords-widget">
+            <h4>Search by Keywords</h4>
+            <input type="text" placeholder="Keywords" />
+          </div>
+
+          <div class="widget mini-posts">
+            <h4>Recent Posts</h4>
+            <div class="mini-list">
+              <div class="mini-item">
+                <img src="222010127.jpg" alt="">
+                <div>
+                  <a href="#">Evergreen Versus Topical Content: An Overview</a>
+                  <small>Oct 14, 2023</small>
+                </div>
+              </div>
+              <div class="mini-item">
+                <img src="222010127.jpg" alt="">
+                <div>
+                  <a href="#">How To Own Your Audience By Creating An Email List</a>
+                  <small>Oct 12, 2023</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Jackson Murazeyesu — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
